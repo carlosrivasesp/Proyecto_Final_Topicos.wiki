@@ -15,7 +15,6 @@ Desarrollo de un sistema web para mejorar los procesos comerciales de la **Ferre
 - [[Justificación]]
 - [[Plan de Trabajo]]
 - [[Solución]]
-- [[BPM del Negocio]]
 - [[Diagrama de la Solución]]
 - [[Implementación de Tópicos]]
 - [[Conclusiones]]
