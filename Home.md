@@ -1,4 +1,4 @@
-# FerreTech SC - Mejorar los procesos comerciales de la Ferretería Santo Cristo
+## FerreTech SC - Mejorar los procesos comerciales de la Ferretería Santo Cristo
 
 Curso: **Tópicos de Tecnología de Información**  
 Semestre: **2025 - 1**  
