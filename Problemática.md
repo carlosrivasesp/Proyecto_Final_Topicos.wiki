@@ -1,5 +1,3 @@
-# Problemática
-
 ## Problemática Principal
 
 - ¿Por qué presentan deficiencias los procesos comerciales de la Ferretería Santo Cristo?
